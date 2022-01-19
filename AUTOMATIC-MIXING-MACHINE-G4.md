@@ -31,17 +31,3 @@
   |4|Machine should be affordable to buyers| 
 
 An industry is looking for automatic mixing machine (blend processor) that should be capable of mixing substances based on laboratory. Machine should be fully automatic. Machine should be small in size approx. 2ft X 2ft. Client's Budget is Rs.5000. 2 separate containers should be made for basic and acidic mixture. Machine should be made up of fibre material so it can become light weight. It should be user friendly. Some sensors should be added for giving indication after the mixing is done. It should have feature like start/stop manually in emergency cases. Machine should work max. 2 hrs.
-Edit message
-Write a small message here explaining this change. (Optional)
-© 2022 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Docs
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
