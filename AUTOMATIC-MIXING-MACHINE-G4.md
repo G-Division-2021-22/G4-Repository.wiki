@@ -34,3 +34,6 @@ An industry is looking for automatic mixing machine (blend processor) that shoul
 
 ## 1.4Function Tree
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Exploration%20Flowchart-1.jpg)
+
+## 1.5Morphological Chart
+![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/7f41ec4b-c582-4286-b9cb-54041ca90290.jfif)
