@@ -17,7 +17,7 @@
   ## 1.2Basic survey and requirements
   |sl.no| Observation from Surveys| Requirements| 
   |-----|-------------------------|-------------|
-  |1| AT a time machine should mix 2 different chemicals|Machine should contain 2 different containers for acidic and basic mixture|
+  |1| At a time machine should mix 2 different chemicals|Machine should contain 2 different containers for acidic and basic mixture|
   |2| Easy to carry|Weight of machine should be minimum 2kg|
   |3|It should work on battery as well as electricity|It requires powerful charger|
   |4|The cost of machine should be affordable| It should prepare in amount of 5000 rupees|
