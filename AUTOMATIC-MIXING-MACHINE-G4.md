@@ -11,7 +11,7 @@
   |5|Size of machine will be 2ftx2ft|Constraint|
   |6|It should work minimum 2hours continuously|Constraint|
   |7|Weight of machine should be maximum 2kg|Constraint|
-  |8|within a month the machine must be ready|Objective|
+  |8|Within a month the machine must be ready|Objective|
   |9|Budget is 5000|Constraint|
   |10|Machine should run on battery|Objective|
   
@@ -39,7 +39,7 @@
   |-----|-----------|
   |1|Machine should be automatic|
   |2|Machine should be portable|
-  |3|Machine should be 
+  |3|Machine should mix solid chemicals|
   |4|Machine should be affordable to buyers| 
 
 An industry is looking for automatic mixing machine (blend processor) that should be capable of mixing substances based on laboratory. Machine should be fully automatic. Machine should be small in size approx. 2ft X 2ft. Client's Budget is Rs.5000. 2 separate containers should be made for basic and acidic mixture. Machine should be made up of fibre material so it can become light weight. It should be user friendly. Some sensors should be added for giving indication after the mixing is done. It should have feature like start/stop manually in emergency cases. Machine should work max. 2 hrs.
