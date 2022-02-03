@@ -15,9 +15,15 @@
 # Concept of the Team
 ## 1. Harshvardhan
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Harsh.jfif)
-![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/569f479c-2aab-4204-973d-1efc5df7bc4f.jfif)
+## 2. Harshita
+
+## 3. Sainath
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/22b4165b-a356-498b-bcb6-fd4ef8bcd770.jfif)
+## 4. Ritesh
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/2a3aed28-6c50-4796-89fd-fdbca6f7db2e.jfif)
+## 5. Prajwal
+![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Prajwal.jfif)
+
 
 
 
