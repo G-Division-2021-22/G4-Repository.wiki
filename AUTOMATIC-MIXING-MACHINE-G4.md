@@ -1,4 +1,5 @@
-
+# Scenario:
+## The "BLEND PROCESSOR" industry is looking to design a mixing machine that should be capable of mixing substances based on the need of Laboratory.
 # 1.PROBLEM DEFINETION
  ## 1.1Need statement :-
   |SL.no|REQUIREMET|OBJECTIVE/CONSTRAINT/FUNCTION|
