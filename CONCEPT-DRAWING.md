@@ -16,7 +16,7 @@
 ## 1. Harshvardhan
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Harsh.jfif)
 ## 2. Harshita
-
+![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Harshita.jfif)
 ## 3. Sainath
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/22b4165b-a356-498b-bcb6-fd4ef8bcd770.jfif)
 ## 4. Ritesh
