@@ -1,7 +1,7 @@
 # Scenario:
 ## The "BLEND PROCESSOR" industry is looking to design a mixing machine that should be capable of mixing substances based on the need of Laboratory.
 # 1.PROBLEM DEFINETION
- ## 1.1Need statement :-
+ ## 1.1 Need statement :-
   |SL.no|REQUIREMET|OBJECTIVE/CONSTRAINT/FUNCTION|
   |-----|----------|-----------------------------|
   |1|Machine should be automatic|Objective|
@@ -15,7 +15,7 @@
   |9|Budget is 5000|Constraint|
   |10|Machine should run on battery|Objective|
   
-  ## 1.2Basic survey and requirements
+  ## 1.2 Basic survey and requirements
   |sl.no| Observation from Surveys| Requirements| 
   |-----|-------------------------|-------------|
   |1| At a time machine should mix 2 different chemicals|Machine should contain 2 different containers for acidic and basic mixture|
@@ -23,17 +23,28 @@
   |3|It should work on battery as well as electricity|It requires powerful charger|
   |4|The cost of machine should be affordable| It should prepare in amount of 5000 rupees|
 
-  ## 1.3Identifying Clients Objectives
+## 1.3 Primary Functions-
+1. The machine is used to mix the chemicals in the lab.
+2. When the chemicals are mixed properly then the machine wil stop automatically.
+3. It can mix upto 100gm of chemicals at a time.
+4. It can work 2hrs in a single charge.
+5. It can also run by both battery and electricity.
+6. It can take provision amount of chemicals.
+7. When the output is ready, the machine should stop automatically.
+8. It can tollarate the ph level of 1 to 14. 
+  
+
+## 1.4 Identifying Clients Objectives
   |sl.no| Objectives|
   |-----|-----------|
   |1|Machine should be automatic|
   |2|Machine should be portable|
-  |3|Machine should be good looking|
+  |3|Machine should be 
   |4|Machine should be affordable to buyers| 
 
 An industry is looking for automatic mixing machine (blend processor) that should be capable of mixing substances based on laboratory. Machine should be fully automatic. Machine should be small in size approx. 2ft X 2ft. Client's Budget is Rs.5000. 2 separate containers should be made for basic and acidic mixture. Machine should be made up of fibre material so it can become light weight. It should be user friendly. Some sensors should be added for giving indication after the mixing is done. It should have feature like start/stop manually in emergency cases. Machine should work max. 2 hrs.
 
-## 1.4Function Tree
+## 1.5 Function Tree
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Exploration%20Flowchart1.jpg)
 
 ## 1.5Morphological Chart
