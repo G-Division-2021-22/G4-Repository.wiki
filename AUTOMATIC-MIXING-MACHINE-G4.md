@@ -5,7 +5,7 @@
   |SL.no|REQUIREMET|OBJECTIVE/CONSTRAINT/FUNCTION|
   |-----|----------|-----------------------------|
   |1|Machine should be automatic|Objective|
-  |2|It should mix the solid chemicals|Objective|
+  |2|It should mix the liquid chemicals|Objective|
   |3|The machine should easy to carry|Objective|
   |4|The machine should be portable|Objective|
   |5|Size of machine will be 2ftx2ft|Constraint|
@@ -18,20 +18,18 @@
   ## 1.2 Basic survey and requirements
   |sl.no| Observation from Surveys| Requirements| 
   |-----|-------------------------|-------------|
-  |1| At a time machine should mix 2 different chemicals|Machine should contain 2 different containers for acidic and basic mixture|
+  |1| At a time machine should mix 2 different liquid chemicals|Machine should contain 2 different containers for two different liquids|
   |2| Easy to carry|Weight of machine should be minimum 2kg|
-  |3|It should work on battery as well as electricity|It requires powerful charger|
+  |3|It should work on electricity|It requires powerful charger|
   |4|The cost of machine should be affordable| It should prepare in amount of 5000 rupees|
 
 ## 1.3 Primary Functions-
-1. The machine is used to mix the chemicals in the lab.
-2. When the chemicals are mixed properly then the machine wil stop automatically.
-3. It can mix upto 100gm of chemicals at a time.
-4. It can work 2hrs in a single charge.
-5. It can also run by both battery and electricity.
-6. It can take provision amount of chemicals.
-7. When the output is ready, the machine should stop automatically.
-8. It can tollarate the ph level of 1 to 14. 
+1. The machine is used to mix the liquid chemicals in the lab.
+2. When the liquid chemicals are mixed properly then the machine wil stop automatically.
+3. It can mix upto 500 ml of liquid chemicals at a time.
+4. It will run by electricity.
+5. It can take provision amount of liquid chemicals.
+6. When the output is ready, the machine should stop automatically.
   
 
 ## 1.4 Identifying Clients Objectives
@@ -39,10 +37,10 @@
   |-----|-----------|
   |1|Machine should be automatic|
   |2|Machine should be portable|
-  |3|Machine should mix solid chemicals|
+  |3|Machine should mix liquid chemicals|
   |4|Machine should be affordable to buyers| 
 
-An industry is looking for automatic mixing machine (blend processor) that should be capable of mixing substances based on laboratory. Machine should be fully automatic. Machine should be small in size approx. 2ft X 2ft. Client's Budget is Rs.5000. 2 separate containers should be made for basic and acidic mixture. Machine should be made up of fibre material so it can become light weight. It should be user friendly. Some sensors should be added for giving indication after the mixing is done. It should have feature like start/stop manually in emergency cases. Machine should work max. 2 hrs.
+An industry is looking for automatic mixing machine that should be capable of mixing substances based on laboratory. Machine should be fully automatic. Machine should be small in size approx. 2ft X 2ft. Client's Budget is Rs.5000. 2 separate containers should be made for two different liquids. Machine can be made up of metal and glass container for safety,because we are mixing liquid chemicals. It should be user friendly. Some sensors should be added for giving indication after the mixing is done. It should have feature like start/stop manually in emergency cases.
 
 ## 1.5 Function Tree
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Exploration%20Flowchart1.jpg)
