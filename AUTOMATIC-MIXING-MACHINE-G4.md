@@ -13,14 +13,13 @@
   |7|Weight of machine should be maximum 2kg|Constraint|
   |8|Within a month the machine must be ready|Objective|
   |9|Budget is 5000|Constraint|
-  |10|Machine should run on battery|Objective|
   
   ## 1.2 Basic survey and requirements
   |sl.no| Observation from Surveys| Requirements| 
   |-----|-------------------------|-------------|
   |1| At a time machine should mix 2 different liquid chemicals|Machine should contain 2 different containers for two different liquids|
   |2| Easy to carry|Weight of machine should be minimum 2kg|
-  |3|It should work on electricity|It requires powerful charger|
+  |3|It should work on electricity|It requires minimum 12V supply|
   |4|The cost of machine should be affordable| It should prepare in amount of 5000 rupees|
 
 ## 1.3 Primary Functions-
