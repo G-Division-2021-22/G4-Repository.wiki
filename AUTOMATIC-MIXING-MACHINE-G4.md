@@ -43,6 +43,7 @@ An industry is looking for automatic mixing machine that should be capable of mi
 
 ## 1.5 3D Model
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Autodesk%20Inventor%20Professional%202022%2031-03-2022%2010_04_22.png)
+![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Autodesk%20Inventor%20Professional%202022%2031-03-2022%2010_06_52.png)
 
 ## 1.5 Function Tree
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Exploration%20Flowchart1.jpg)
