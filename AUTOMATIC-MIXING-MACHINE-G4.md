@@ -39,7 +39,8 @@
   |3|Machine should mix liquid chemicals|
   |4|Machine should be affordable to buyers| 
 
-1.4.1 An industry is looking for automatic mixing machine that should be capable of mixing substances based on laboratory. Machine should be fully automatic. Machine should be small in size approx. 2ft X 2ft. Client's Budget is Rs.5000. 2 separate containers should be made for two different liquids. Machine can be made up of metal and glass container for safety,because we are mixing liquid chemicals. It should be user friendly. Some sensors should be added for giving indication after the mixing is done. It should have feature like start/stop manually in emergency cases.
+# 1.4.1 
+An industry is looking for automatic mixing machine that should be capable of mixing substances based on laboratory. Machine should be fully automatic. Machine should be small in size approx. 2ft X 2ft. Client's Budget is Rs.5000. 2 separate containers should be made for two different liquids. Machine can be made up of metal and glass container for safety,because we are mixing liquid chemicals. It should be user friendly. Some sensors should be added for giving indication after the mixing is done. It should have feature like start/stop manually in emergency cases.
 
 
 ## 1.5 Function Tree
