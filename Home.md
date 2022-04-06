@@ -1,5 +1,4 @@
-# Project Guide
-## Sujata Patil Mam
+# Project Guide: SUJATA PATIL MAM
 
 
 # Introduction to the Group
