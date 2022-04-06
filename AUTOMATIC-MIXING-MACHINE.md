@@ -41,3 +41,12 @@
    |4|Machine should cost below Rs.5000|
 
 
+## 1.5 Identifying Clients Functions
+   |Sr.no|Functions|
+   |-----|---------|
+   |1|It should take provision amount of chemicals|
+   |2|It should mix two different Liquid Chemicals|
+   |3|It should run on electricity|
+   |4|When output is ready, machine should stop automatically|
+
+
