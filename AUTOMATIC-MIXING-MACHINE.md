@@ -39,9 +39,14 @@
    |Sr.no|Contraints|
    |-----|----------|
    |1|Size of machine should be 2ft*2ft|
-   |2|It should work minimum 2hours continuously|
+   |2|It should work minimum 2 hours continuously|
    |3|Weight of machine should be maximum 2kg|
    |4|Machine should cost below Rs.5000|
+
+
+## Problem Defination Version 1.2
+### Design a machine such that its dimension should be 2ft*2ft. Or it can be less that too. Machine should work 2 hours Continuously. As the machine is portable its maximum weight should be 2kg. Everyone should afford so its cost should be maximum Rs.5000. 
+
 
 
 # 1.5 Identifying Clients Functions
