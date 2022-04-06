@@ -2,17 +2,16 @@
 ## The "BLEND PROCESSOR" industry is looking to design a mixing machine that should be capable of mixing substances based on the need of Laboratory.
 # 1.PROBLEM DEFINETION
  ## 1.1 Need statement :-
-  |SL.no|REQUIREMET|OBJECTIVE/CONSTRAINT/FUNCTION|
-  |-----|----------|-----------------------------|
-  |1|Machine should be automatic|Objective|
-  |2|It should mix the liquid chemicals|Objective|
-  |3|The machine should easy to carry|Objective|
-  |4|The machine should be portable|Objective|
-  |5|Size of machine should be 2ft*2ft|Constraint|
-  |6|It should work minimum 2hours continuously|Constraint|
-  |7|Weight of machine should be maximum 2kg|Constraint|
-  |8|Within a month the machine must be ready|Objective|
-  |9|Machine should cost below Rs.5000|Constraint|
+  |SL.no|QUESTIONS|REQUIREMET|OBJECTIVE/CONSTRAINT/FUNCTION|
+  |-----|---------|----------|-----------------------------|
+  |1|How the machine should be?|Machine should be automatic|Objective|
+  |2|What kind of chemical should it mix?|It should mix the liquid chemicals|Objective|
+  |3|How thw machine should be?|The machine should be portable|Objective|
+  |4|What should be Dimensions?|Size of machine should be 2ft*2ft|Constraint|
+  |5|How long machine should work?|It should work minimum 2hours continuously|Constraint|
+  |6|What should be the weight of Machine?|Weight of machine should be maximum 2kg|Constraint|
+  |7|How much time is required to make this machine?|Within a month the machine must be ready|Objective|
+  |8|What should be the cost of Machine?|Machine should cost below Rs.5000|Constraint|
   
   ## 1.2 Basic survey and requirements
   |sl.no| Observation from Surveys| Requirements| 
