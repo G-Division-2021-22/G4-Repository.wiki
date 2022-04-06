@@ -8,11 +8,11 @@
   |2|It should mix the liquid chemicals|Objective|
   |3|The machine should easy to carry|Objective|
   |4|The machine should be portable|Objective|
-  |5|Size of machine will be 2ftx2ft|Constraint|
+  |5|Size of machine should be 2ft*2ft|Constraint|
   |6|It should work minimum 2hours continuously|Constraint|
   |7|Weight of machine should be maximum 2kg|Constraint|
   |8|Within a month the machine must be ready|Objective|
-  |9|Budget is 5000|Constraint|
+  |9|Machine should cost below Rs.5000|Constraint|
   
   ## 1.2 Basic survey and requirements
   |sl.no| Observation from Surveys| Requirements| 
@@ -23,13 +23,21 @@
   |4|The cost of machine should be affordable| It should prepare in amount of 5000 rupees|
   
 
-## 1.4 Identifying Clients Objectives
-  |sl.no| Objectives|
+## 1.3 Identifying Clients Objectives
+  |Sr.no| Objectives|
   |-----|-----------|
   |1|Machine should be automatic|
   |2|Machine should be portable|
   |3|Machine should mix liquid chemicals|
   |4|Machine should be affordable to buyers| 
 
+
+## 1.4 Identifying Clients Constraints
+   |Sr.no|Contraints|
+   |-----|----------|
+   |1|Size of machine should be 2ft*2ft|
+   |2|It should work minimum 2hours continuously|
+   |3|Weight of machine should be maximum 2kg|
+   |4|Machine should cost below Rs.5000|
 
 
