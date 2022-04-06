@@ -21,14 +21,6 @@
   |2| Easy to carry|Weight of machine should be minimum 2kg|
   |3|It should work on electricity|It requires minimum 12V supply|
   |4|The cost of machine should be affordable| It should prepare in amount of 5000 rupees|
-
-## 1.3 Primary Functions-
-1. The machine is used to mix the liquid chemicals in the lab.
-2. When the liquid chemicals are mixed properly then the machine wil stop automatically.
-3. It can mix upto 500 ml of liquid chemicals at a time.
-4. It will run by electricity.
-5. It can take provision amount of liquid chemicals.
-6. When the output is ready, the machine should stop automatically.
   
 
 ## 1.4 Identifying Clients Objectives
@@ -39,7 +31,5 @@
   |3|Machine should mix liquid chemicals|
   |4|Machine should be affordable to buyers| 
 
-## 1.4.1 
-An industry is looking for automatic mixing machine that should be capable of mixing substances based on laboratory. Machine should be fully automatic. Machine should be small in size approx. 2ft X 2ft. Client's Budget is Rs.5000. 2 separate containers should be made for two different liquids. Machine can be made up of metal and glass container for safety,because we are mixing liquid chemicals. It should be user friendly. Some sensors should be added for giving indication after the mixing is done. It should have feature like start/stop manually in emergency cases.
 
 
