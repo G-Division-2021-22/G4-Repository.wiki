@@ -12,6 +12,14 @@
 | |Total| |0|4|9|-11|-1|
 
 
+## 1.5 Function Tree
+![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Exploration%20Flowchart1.jpg)
+
+## 1.6 Morphological Chart
+![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/MORPHOLOGICAL%20CHART1.jpg)
+
+
+
 # Concept of the Team
 ## 1. Harshvardhan
 ![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/Harsh.jfif)
