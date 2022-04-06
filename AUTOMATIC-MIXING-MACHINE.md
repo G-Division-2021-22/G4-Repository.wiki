@@ -31,6 +31,10 @@
   |4|Machine should be affordable to buyers| 
 
 
+## Problem Defination Version 1.1
+### Design a Machine such that it should be automatic. The machine have to be used in laboratories so it should be light weight and portable. So that anyone can easily carry it. Machine should mix only Liquid Chemicals. As every schools or collages can use this so make it affordable to everyone.
+
+
 # 1.4 Identifying Clients Constraints
    |Sr.no|Contraints|
    |-----|----------|
