@@ -1,7 +1,7 @@
 # We have done our virtual implimentation in Autodesk Inventor.
 
 ## Circuit Diagram
-
+![](https://github.com/G-Division-2021-22/G4-Repository/blob/main/0001%5B1%5D.jpg)
 
 
 ## 3D Model
