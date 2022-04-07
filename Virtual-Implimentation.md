@@ -1,5 +1,9 @@
 # We have done our virtual implimentation in Autodesk Inventor.
 
+## Circuit Diagram
+
+
+
 ## 3D Model
 
 ## Parts Of the Machine
