@@ -58,3 +58,7 @@
    |4|When output is ready, machine should stop automatically|
 
 
+## Problem Defination Version 1.3
+### Design a machine that can take provision amount of liquid chemicals on its own. The machine should mix two different types of chemicals. Machine should run on Electricity. When the mixture is done, machine should stop on its own.  
+
+
